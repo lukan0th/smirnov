@@ -1,0 +1,224 @@
+---
+import Layout from '../layouts/Layout.astro';
+import LeafOrnament from '../components/LeafOrnament.astro';
+---
+<Layout title="Мероприятия" currentPage="/events"
+  description="Банкеты, свадьбы, поминальные обеды, корпоративы в ЭРГК Смирновъ, Сысерть">
+
+  <div class="page-hero">
+    <div class="page-hero-bg"></div>
+    <p class="eyebrow fade-in">Для каждого события</p>
+    <h1 class="fade-in delay-1">Мероприятия</h1>
+    <div style="margin-top:16px" class="fade-in delay-2">
+      <LeafOrnament color="#9A7E45" size={100}/>
+    </div>
+  </div>
+
+  <!-- БАНКЕТЫ И СВАДЬБЫ -->
+  <section class="section" id="banquet">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start;max-width:1100px;margin:0 auto">
+      <div>
+        <p class="eyebrow" style="margin-bottom:12px">Торжества</p>
+        <h2 style="margin-bottom:20px">Банкеты<br/>и свадьбы</h2>
+        <div class="rule"><div class="rule-dot"></div></div>
+        <p style="font-size:0.9rem;color:var(--stone);line-height:1.75;margin-bottom:24px">
+          Три банкетных зала с видом на природу. Вместимость — от 20 до 200 гостей.
+          Живая музыка, декор, координация — всё под одной крышей.
+        </p>
+        <ul style="list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:32px">
+          {[
+            'Залы от 20 до 200 гостей',
+            'Живая музыка и DJ',
+            'Праздничный декор',
+            'Авторское меню',
+            'Ведущий и фотограф — по договорённости',
+          ].map(item => (
+            <li style="display:flex;align-items:center;gap:10px;font-size:0.88rem;color:var(--forest)">
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M7 1 C5 3, 3 5, 3 7 C3 10, 5 12, 7 13 C9 12, 11 10, 11 7 C11 5, 9 3, 7 1Z"
+                      fill="#9A7E45" opacity="0.5"/>
+              </svg>
+              {item}
+            </li>
+          ))}
+        </ul>
+        <a href="#form" class="btn btn-primary">Узнать стоимость</a>
+      </div>
+      <div style="background:var(--forest);border-radius:var(--r-md);min-height:380px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden">
+        <svg style="position:absolute;inset:0;width:100%;height:100%;opacity:0.08" viewBox="0 0 400 380" fill="none" aria-hidden="true">
+          <path d="M200 20 C140 60, 60 100, 60 180 C60 280, 130 340, 200 360 C270 340, 340 280, 340 180 C340 100, 260 60, 200 20Z" stroke="#F2EDE4" stroke-width="1"/>
+          <path d="M200 60 C155 90, 100 120, 100 180 C100 255, 155 305, 200 320 C245 305, 300 255, 300 180 C300 120, 245 90, 200 60Z" stroke="#F2EDE4" stroke-width="0.5"/>
+        </svg>
+        <div style="text-align:center;position:relative;z-index:1">
+          <p style="font-family:var(--fell);font-style:italic;font-size:1.4rem;color:var(--cream);opacity:0.8">
+            «Ваш праздник —<br/>наша забота»
+          </p>
+          <div style="margin-top:16px">
+            <LeafOrnament color="#9A7E45" size={80}/>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПОМИНАЛЬНЫЕ -->
+  <div class="band-dark" id="pominalny">
+    <div style="max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center">
+      <div>
+        <p class="eyebrow" style="margin-bottom:12px">Траурные мероприятия</p>
+        <h2 style="color:var(--cream);margin-bottom:20px">Поминальные<br/>обеды</h2>
+        <div class="rule" style="color:var(--cream)"><div class="rule-dot"></div></div>
+        <p style="font-size:0.9rem;color:var(--stone-light);line-height:1.75;margin-bottom:28px">
+          Мы понимаем, насколько важна в этот момент спокойная и достойная обстановка.
+          Отдельный зал, деликатный персонал, традиционное поминальное меню.
+          Принимаем заявки в любое время.
+        </p>
+        <ul style="list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:32px">
+          {[
+            'Отдельный закрытый зал',
+            'Традиционное меню (кутья, блины, щи)',
+            'Без минимального числа гостей',
+            'Организация в короткие сроки',
+          ].map(item => (
+            <li style="display:flex;align-items:center;gap:10px;font-size:0.88rem;color:var(--stone-light)">
+              <span style="width:4px;height:4px;background:var(--gold-dim);border-radius:50%;flex-shrink:0"></span>
+              {item}
+            </li>
+          ))}
+        </ul>
+        <a href="#form" class="btn btn-light">Оставить заявку</a>
+      </div>
+      <div style="border-left:1px solid rgba(242,237,228,0.1);padding-left:72px">
+        <p style="font-family:var(--fell);font-style:italic;font-size:1.1rem;color:rgba(242,237,228,0.55);line-height:1.8">
+          Мы работаем тихо и внимательно, чтобы вы могли сосредоточиться на том, что важно.
+        </p>
+        <div style="margin-top:24px">
+          <LeafOrnament color="rgba(154,126,69,0.5)" size={96}/>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- КОРПОРАТИВЫ -->
+  <section class="section" id="corporate">
+    <div style="max-width:1100px;margin:0 auto">
+      <div class="section-header">
+        <p class="eyebrow">Бизнес-мероприятия</p>
+        <h2>Корпоративы<br/>и аренда зала</h2>
+        <div class="rule" style="max-width:200px"><div class="rule-dot"></div></div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2px;background:var(--parchment);border-radius:var(--r-md);overflow:hidden;margin-bottom:48px">
+        {[
+          { title: 'Конференции', desc: 'Проектор, экран, микрофон, расстановка по запросу' },
+          { title: 'Корпоративные ужины', desc: 'Меню, обслуживание, живая музыка по желанию' },
+          { title: 'Тимбилдинг', desc: 'Территория комплекса для активностей на природе' },
+          { title: 'Аренда зала', desc: 'Без организации — просто пространство и кейтеринг' },
+        ].map(item => (
+          <div style="background:var(--ivory);padding:32px 24px">
+            <h3 style="font-size:1.1rem;margin-bottom:8px">{item.title}</h3>
+            <p style="font-size:0.82rem;color:var(--stone);line-height:1.6">{item.desc}</p>
+          </div>
+        ))}
+      </div>
+      <a href="#form" class="btn btn-outline">Запросить расчёт</a>
+    </div>
+  </section>
+
+  <!-- ФОРМА ЗАЯВКИ -->
+  <div class="band-dark" id="form">
+    <div style="max-width:720px;margin:0 auto">
+      <div class="section-header centered" style="margin-bottom:48px">
+        <p class="eyebrow">Свяжитесь с нами</p>
+        <h2 style="color:var(--cream)">Оставить заявку</h2>
+        <div style="display:flex;justify-content:center;margin-top:12px">
+          <LeafOrnament color="#9A7E45" size={80}/>
+        </div>
+      </div>
+
+      <form class="form-grid" name="event-request" method="POST" action="/thanks">
+        <div class="form-field">
+          <label for="name">Имя</label>
+          <input type="text" id="name" name="name" placeholder="Иван Смирнов" required/>
+        </div>
+        <div class="form-field">
+          <label for="phone">Телефон</label>
+          <input type="tel" id="phone" name="phone" placeholder="+7 (900) 000-00-00" required/>
+        </div>
+        <div class="form-field">
+          <label for="event-type">Тип мероприятия</label>
+          <select id="event-type" name="event-type">
+            <option value="banquet">Банкет / свадьба</option>
+            <option value="pominalny">Поминальный обед</option>
+            <option value="corporate">Корпоратив</option>
+            <option value="birthday">День рождения</option>
+            <option value="other">Другое</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="guests">Количество гостей</label>
+          <input type="number" id="guests" name="guests" placeholder="50" min="5"/>
+        </div>
+        <div class="form-field">
+          <label for="date">Желаемая дата</label>
+          <input type="date" id="date" name="date"/>
+        </div>
+        <div class="form-field">
+          <label for="budget">Бюджет (ориентировочно)</label>
+          <select id="budget" name="budget">
+            <option value="">Не указан</option>
+            <option value="under50">До 50 000 ₽</option>
+            <option value="50-150">50 000 — 150 000 ₽</option>
+            <option value="150-300">150 000 — 300 000 ₽</option>
+            <option value="over300">Более 300 000 ₽</option>
+          </select>
+        </div>
+        <div class="form-field full">
+          <label for="comment">Пожелания</label>
+          <textarea id="comment" name="comment" placeholder="Живая музыка, тематика, особые пожелания…"></textarea>
+        </div>
+        <div class="form-field full" style="padding-top:8px">
+          <button type="submit" class="btn btn-primary" style="width:fit-content">
+            Отправить заявку
+          </button>
+        </div>
+      </form>
+
+      <div style="margin-top:48px;padding-top:40px;border-top:1px solid rgba(242,237,228,0.1)">
+        <div class="contact-strip" style="border-color:rgba(242,237,228,0.1)">
+          <div>
+            <div class="contact-item-label">Телефон</div>
+            <div class="contact-item-value" style="color:var(--cream)">+7 (XXX) XXX-XX-XX</div>
+          </div>
+          <div>
+            <div class="contact-item-label">ВКонтакте</div>
+            <div class="contact-item-value">
+              <a href="https://vk.com/smirnov_sysert" target="_blank" rel="noopener"
+                 style="color:var(--cream);text-decoration-color:var(--gold-dim)">
+                vk.com/smirnov_sysert
+              </a>
+            </div>
+          </div>
+          <div>
+            <div class="contact-item-label">Режим работы</div>
+            <div class="contact-item-value" style="color:var(--cream);font-size:0.95rem">
+              Ежедневно, 10:00 — 22:00
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</Layout>
+
+<style>
+  @media (max-width: 768px) {
+    div[style*="grid-template-columns:1fr 1fr"] {
+      grid-template-columns: 1fr !important;
+    }
+    div[style*="border-left"] {
+      border-left: none !important;
+      padding-left: 0 !important;
+    }
+  }
+</style>

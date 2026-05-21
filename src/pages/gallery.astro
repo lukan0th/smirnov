@@ -1,0 +1,84 @@
+---
+import Layout from '../layouts/Layout.astro';
+import LeafOrnament from '../components/LeafOrnament.astro';
+
+const placeholders = [
+  { label: 'Банкетный зал', bg: '#1E2B1F', accent: '#2C3E2E' },
+  { label: 'Территория', bg: '#263830', accent: '#2A3C28' },
+  { label: 'Гостиничный корпус', bg: '#2A3020', accent: '#1E2B1F' },
+  { label: 'Зал торжеств', bg: '#2C3E2E', accent: '#263830' },
+  { label: 'Природа', bg: '#1E2B1F', accent: '#2C3E2E' },
+  { label: 'Уральский лес', bg: '#263830', accent: '#2A3020' },
+];
+---
+<Layout title="Галерея" currentPage="/gallery"
+  description="Фотогалерея и 3D-тур ЭРГК Смирновъ в Сысерти">
+
+  <div class="page-hero">
+    <div class="page-hero-bg"></div>
+    <p class="eyebrow fade-in">Атмосфера и пространство</p>
+    <h1 class="fade-in delay-1">Галерея</h1>
+    <div style="margin-top:16px" class="fade-in delay-2">
+      <LeafOrnament color="#9A7E45" size={100}/>
+    </div>
+  </div>
+
+  <!-- 3D TUR -->
+  <section class="section">
+    <div style="max-width:1100px;margin:0 auto">
+      <div class="section-header centered">
+        <p class="eyebrow">Виртуальный тур</p>
+        <h2>Прогуляйтесь по комплексу</h2>
+      </div>
+
+      <div style="background:var(--forest);border-radius:var(--r-md);min-height:360px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:20px;margin-top:40px;position:relative;overflow:hidden">
+        <svg style="position:absolute;inset:0;width:100%;height:100%;opacity:0.05" viewBox="0 0 800 360" fill="none" aria-hidden="true">
+          <circle cx="400" cy="180" r="160" stroke="#F2EDE4" stroke-width="1"/>
+          <circle cx="400" cy="180" r="100" stroke="#F2EDE4" stroke-width="0.5"/>
+          <circle cx="400" cy="180" r="50" stroke="#F2EDE4" stroke-width="0.5"/>
+          <line x1="240" y1="180" x2="560" y2="180" stroke="#F2EDE4" stroke-width="0.5"/>
+          <line x1="400" y1="20" x2="400" y2="340" stroke="#F2EDE4" stroke-width="0.5"/>
+        </svg>
+        <svg width="52" height="52" viewBox="0 0 52 52" fill="none" aria-hidden="true" style="position:relative;z-index:1">
+          <circle cx="26" cy="26" r="24" stroke="#9A7E45" stroke-width="0.8" opacity="0.6"/>
+          <path d="M18 26 A8 8 0 1 1 34 26 A8 8 0 1 1 18 26Z" stroke="#9A7E45" stroke-width="0.8" opacity="0.4"/>
+          <path d="M26 2 L26 50" stroke="#9A7E45" stroke-width="0.4" opacity="0.3"/>
+          <path d="M2 26 L50 26" stroke="#9A7E45" stroke-width="0.4" opacity="0.3"/>
+        </svg>
+        <p style="font-family:var(--serif);font-size:1.2rem;color:var(--cream);opacity:0.8;position:relative;z-index:1">
+          3D-тур · интеграция навсе360
+        </p>
+        <p style="font-size:0.78rem;color:var(--stone-light);letter-spacing:0.1em;position:relative;z-index:1;text-align:center;max-width:380px">
+          Виртуальный тур будет встроен после предоставления панорамных материалов
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHOTO GRID -->
+  <section class="section" style="padding-top:0">
+    <div style="max-width:1100px;margin:0 auto">
+      <div class="section-header" style="margin-bottom:32px">
+        <p class="eyebrow">Фотографии</p>
+        <h2>Комплекс и залы</h2>
+        <p style="font-size:0.82rem;color:var(--stone);margin-top:8px">
+          Фото появятся после фотосессии — пока ниже показана структура галереи.
+        </p>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:auto auto;gap:12px">
+        {placeholders.map((p, i) => (
+          <div style={`background:${p.bg};border-radius:var(--r-md);aspect-ratio:${i === 0 ? '16/9' : i === 4 ? '4/3' : '1'};${i === 0 ? 'grid-column:span 2;' : ''}display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;position:relative;overflow:hidden`}>
+            <svg style="position:absolute;inset:0;width:100%;height:100%;opacity:0.07" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+              <path d="M100 10 C70 30, 30 60, 30 100 C30 150, 60 185, 100 190 C140 185, 170 150, 170 100 C170 60, 130 30, 100 10Z" stroke="#F2EDE4" stroke-width="0.8"/>
+            </svg>
+            <div style="font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:rgba(242,237,228,0.4);position:relative;z-index:1">
+              {p.label}
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+</Layout>

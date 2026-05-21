@@ -1,0 +1,214 @@
+---
+import Layout from '../layouts/Layout.astro';
+import LeafOrnament from '../components/LeafOrnament.astro';
+---
+<Layout title="Главная" currentPage="/">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-content">
+      <p class="eyebrow fade-in">Сысерть · Свердловская область</p>
+
+      <div class="hero-ornament fade-in delay-1">
+        <div class="hero-ornament-line"></div>
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+          <path d="M9 1 C6 4, 3 6, 3 9 C3 13, 6 16, 9 17 C12 16, 15 13, 15 9 C15 6, 12 4, 9 1Z"
+                fill="none" stroke="#9A7E45" stroke-width="0.8" opacity="0.7"/>
+          <circle cx="9" cy="9" r="1.5" fill="#9A7E45" opacity="0.6"/>
+        </svg>
+        <div class="hero-ornament-line r"></div>
+      </div>
+
+      <h1 class="fade-in delay-2">
+        Смирнов<span class="yer">ъ</span>
+      </h1>
+
+      <p class="hero-tagline fade-in delay-3">
+        Загородный комплекс в сердце уральской природы
+      </p>
+
+      <div class="fade-in delay-4">
+        <LeafOrnament color="#9A7E45" size={120}/>
+      </div>
+
+      <div class="hero-btns fade-in delay-5">
+        <a href="/events#form" class="btn btn-primary">Оставить заявку</a>
+        <a href="/hotel" class="btn btn-light">Гостиница</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+      <div class="scroll-line"></div>
+      <span>листать</span>
+    </div>
+  </section>
+
+  <!-- АНОНС: ЧТО МЫ ПРЕДЛАГАЕМ -->
+  <section class="section">
+    <div class="section-header centered">
+      <p class="eyebrow">Наши возможности</p>
+      <h2>Пространство для важных событий</h2>
+      <div style="display:flex;justify-content:center;margin-top:16px">
+        <LeafOrnament color="#9A7E45" size={96}/>
+      </div>
+    </div>
+
+    <div class="events-grid">
+
+      <!-- БАНКЕТЫ -->
+      <div class="event-card">
+        <div class="event-card-icon">
+          <svg viewBox="0 0 300 160" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M0 80 Q75 40, 150 80 Q225 120, 300 80" stroke="#F2EDE4" stroke-width="0.6"/>
+            <path d="M0 100 Q75 60, 150 100 Q225 140, 300 100" stroke="#F2EDE4" stroke-width="0.4"/>
+            <circle cx="60" cy="60" r="30" stroke="#F2EDE4" stroke-width="0.5"/>
+            <circle cx="150" cy="40" r="40" stroke="#F2EDE4" stroke-width="0.5"/>
+            <circle cx="240" cy="60" r="30" stroke="#F2EDE4" stroke-width="0.5"/>
+            <path d="M30 120 Q80 90, 120 110 Q160 130, 200 110 Q240 90, 270 110" stroke="#F2EDE4" stroke-width="0.4"/>
+          </svg>
+          <span class="event-card-icon-label" aria-hidden="true">⬡</span>
+        </div>
+        <div class="event-card-body">
+          <p class="eyebrow" style="margin-bottom:8px">Торжества</p>
+          <h3>Банкеты и свадьбы</h3>
+          <p>Залы до 200 гостей, живая музыка, полное сопровождение — от оформления до праздничного стола.</p>
+          <a href="/events" class="btn btn-outline">Подробнее</a>
+        </div>
+      </div>
+
+      <!-- ПОМИНАЛЬНЫЕ -->
+      <div class="event-card">
+        <div class="event-card-icon" style="background:#263830">
+          <svg viewBox="0 0 300 160" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M150 10 C140 30, 120 50, 120 80 C120 110, 135 130, 150 145 C165 130, 180 110, 180 80 C180 50, 160 30, 150 10Z" stroke="#F2EDE4" stroke-width="0.5"/>
+            <path d="M100 60 C110 55, 125 58, 130 70" stroke="#F2EDE4" stroke-width="0.4"/>
+            <path d="M200 60 C190 55, 175 58, 170 70" stroke="#F2EDE4" stroke-width="0.4"/>
+            <line x1="20" y1="145" x2="280" y2="145" stroke="#F2EDE4" stroke-width="0.4" opacity="0.5"/>
+          </svg>
+          <span class="event-card-icon-label" aria-hidden="true">✦</span>
+        </div>
+        <div class="event-card-body">
+          <p class="eyebrow" style="margin-bottom:8px">Траурные мероприятия</p>
+          <h3>Поминальные обеды</h3>
+          <p>Спокойная, достойная обстановка. Традиционное меню, деликатный сервис, отдельные залы.</p>
+          <a href="/events#pominalny" class="btn btn-outline">Подробнее</a>
+        </div>
+      </div>
+
+      <!-- КОРПОРАТИВЫ -->
+      <div class="event-card">
+        <div class="event-card-icon" style="background:#2A3C28">
+          <svg viewBox="0 0 300 160" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="40" y="60" width="60" height="60" rx="2" stroke="#F2EDE4" stroke-width="0.5"/>
+            <rect x="120" y="40" width="60" height="80" rx="2" stroke="#F2EDE4" stroke-width="0.5"/>
+            <rect x="200" y="70" width="60" height="50" rx="2" stroke="#F2EDE4" stroke-width="0.5"/>
+            <line x1="40" y1="145" x2="260" y2="145" stroke="#F2EDE4" stroke-width="0.5"/>
+          </svg>
+          <span class="event-card-icon-label" aria-hidden="true">◈</span>
+        </div>
+        <div class="event-card-body">
+          <p class="eyebrow" style="margin-bottom:8px">Бизнес-мероприятия</p>
+          <h3>Корпоративы и аренда зала</h3>
+          <p>Конференции, корпоративные ужины, тимбилдинг. Проектор, звук, кейтеринг — всё включено.</p>
+          <a href="/events#corporate" class="btn btn-outline">Подробнее</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ТЁМНАЯ ПОЛОСА: КОМПЛЕКС В ЦИФРАХ -->
+  <div class="band-dark">
+    <div style="max-width:1200px;margin:0 auto;padding:0 48px">
+      <div class="section-header centered" style="margin-bottom:48px">
+        <p class="eyebrow">Комплекс в цифрах</p>
+        <h2>Масштаб и возможности</h2>
+      </div>
+      <div class="halls-grid">
+        <div class="hall-item">
+          <div class="hall-num">3</div>
+          <div class="hall-unit">зала</div>
+          <div class="hall-label">Банкетных зала</div>
+        </div>
+        <div class="hall-item">
+          <div class="hall-num">200</div>
+          <div class="hall-unit">гостей</div>
+          <div class="hall-label">Максимальная вместимость</div>
+        </div>
+        <div class="hall-item">
+          <div class="hall-num">50</div>
+          <div class="hall-unit">км от Екб</div>
+          <div class="hall-label">Загородный отдых</div>
+        </div>
+        <div class="hall-item">
+          <div class="hall-num">10+</div>
+          <div class="hall-unit">номеров</div>
+          <div class="hall-label">Гостиничный корпус</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- РЕСТОРАН: ЗАГЛУШКА -->
+  <div class="stub-band">
+    <div style="max-width:1200px;margin:0 auto">
+      <p class="eyebrow" style="text-align:center;margin-bottom:12px">Скоро открытие</p>
+      <h2 style="text-align:center;font-size:1.8rem;margin-bottom:16px">Ресторан</h2>
+      <LeafOrnament color="#9A7E45" size={80}/>
+      <p style="margin-top:16px">
+        Ресторан комплекса откроется в ближайшее время. Следите за обновлениями в&nbsp;
+        <a href="https://vk.com/smirnov_sysert" target="_blank" rel="noopener"
+           style="color:var(--forest);text-decoration-color:var(--gold-dim)">ВКонтакте</a>.
+      </p>
+    </div>
+  </div>
+
+  <!-- ГОСТИНИЦА: АНОНС -->
+  <section class="section" style="background:var(--cream)">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;max-width:1100px;margin:0 auto">
+      <div>
+        <p class="eyebrow" style="margin-bottom:12px">Отдых и проживание</p>
+        <h2 style="margin-bottom:20px">Гостиница<br/>на природе</h2>
+        <div class="rule"><div class="rule-dot"></div></div>
+        <p style="font-size:0.92rem;color:var(--stone);line-height:1.75;margin-bottom:32px">
+          Уютные номера в окружении уральских лесов. Стандарт, люкс и семейные — выбирайте отдых
+          по душе. Завтрак включён.
+        </p>
+        <a href="/hotel" class="btn btn-primary">Посмотреть номера</a>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+        <div style="background:var(--forest-mid);height:180px;border-radius:var(--r-md);display:flex;align-items:center;justify-content:center">
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <rect x="8" y="24" width="32" height="18" rx="2" stroke="#C4BFB5" stroke-width="1"/>
+            <path d="M4 24 L24 8 L44 24" stroke="#C4BFB5" stroke-width="1" stroke-linecap="round"/>
+            <rect x="18" y="32" width="12" height="10" rx="1" stroke="#C4BFB5" stroke-width="0.8"/>
+          </svg>
+        </div>
+        <div style="background:var(--forest);height:220px;border-radius:var(--r-md);margin-top:-20px;display:flex;align-items:center;justify-content:center">
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <path d="M24 4 C18 10, 10 16, 10 24 C10 34, 16 42, 24 44 C32 42, 38 34, 38 24 C38 16, 30 10, 24 4Z" stroke="#9A7E45" stroke-width="0.8" opacity="0.7"/>
+            <circle cx="24" cy="24" r="4" fill="#9A7E45" opacity="0.4"/>
+          </svg>
+        </div>
+        <div style="background:var(--bark);opacity:0.6;height:120px;border-radius:var(--r-md)"></div>
+        <div style="background:var(--forest-soft);height:150px;border-radius:var(--r-md);display:flex;align-items:center;justify-content:center">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <path d="M18 3 C12 9, 6 14, 6 20 C6 28, 11 33, 18 34 C25 33, 30 28, 30 20 C30 14, 24 9, 18 3Z" stroke="#C4BFB5" stroke-width="0.8"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</Layout>
+
+<style>
+  .events-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px; }
+  .stub-band { text-align: center; }
+  @media (max-width: 768px) {
+    section div[style*="grid-template-columns:1fr 1fr"] {
+      grid-template-columns: 1fr !important;
+    }
+  }
+</style>

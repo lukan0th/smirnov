@@ -1,0 +1,35 @@
+---
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description?: string;
+  currentPage?: string;
+}
+
+const {
+  title,
+  description = 'Ресторанно-гостиничный комплекс Смирновъ в Сысерти. Банкеты, свадьбы, поминальные обеды, корпоративы. Уральская природа.',
+  currentPage = '/'
+} = Astro.props;
+---
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content={description}/>
+  <title>{title} — ЭРГК Смирновъ, Сысерть</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+</head>
+<body>
+  <Nav currentPage={currentPage}/>
+  <main>
+    <slot/>
+  </main>
+  <Footer/>
+</body>
+</html>

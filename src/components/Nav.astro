@@ -1,0 +1,42 @@
+---
+interface Props {
+  currentPage?: string;
+}
+const { currentPage = '/' } = Astro.props;
+
+const links = [
+  { href: '/',           label: 'Главная'    },
+  { href: '/events',     label: 'Мероприятия' },
+  { href: '/hotel',      label: 'Гостиница'  },
+  { href: '/gallery',    label: 'Галерея'    },
+  { href: '/contacts',   label: 'Контакты'   },
+];
+---
+<header class="nav">
+  <a href="/" class="nav-logo">Смирновъ</a>
+
+  <nav aria-label="Основная навигация">
+    <ul class="nav-links">
+      {links.map(l => (
+        <li>
+          <a href={l.href} class={currentPage === l.href ? 'active' : ''}>
+            {l.label}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </nav>
+
+  <div class="nav-cta">
+    <a href="/events#form" class="btn btn-light">Оставить заявку</a>
+  </div>
+</header>
+
+<style>
+  .nav-links a.active {
+    color: var(--cream);
+  }
+  .nav-links a.active::after {
+    transform: scaleX(1);
+  }
+</style>

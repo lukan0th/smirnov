@@ -1,0 +1,14 @@
+---
+import Layout from '../layouts/Layout.astro';
+import LeafOrnament from '../components/LeafOrnament.astro';
+---
+<Layout title="Заявка принята" currentPage="">
+  <div style="min-height:100vh;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:120px 48px;background:var(--forest)">
+    <LeafOrnament color="#9A7E45" size={120}/>
+    <h1 style="color:var(--cream);margin-top:32px;font-size:2.5rem">Заявка принята</h1>
+    <p style="color:var(--stone-light);max-width:440px;margin:16px auto 0;font-size:0.95rem;line-height:1.75">
+      Мы свяжемся с вами в ближайшее время, чтобы обсудить детали.
+    </p>
+    <a href="/" class="btn btn-light" style="margin-top:40px">На главную</a>
+  </div>
+</Layout>

@@ -1,0 +1,21 @@
+---
+import LeafOrnament from './LeafOrnament.astro';
+---
+<footer class="footer">
+  <div style="font-size:0.7rem; letter-spacing:0.1em;">
+    г. Сысерть, Свердловская обл.<br/>
+    <a href="https://vk.com/smirnov_sysert" target="_blank" rel="noopener"
+       style="color:inherit;text-decoration:none;opacity:0.6">vk.com/smirnov_sysert</a>
+  </div>
+
+  <div class="footer-logo">
+    Смирновъ<br/>
+    <LeafOrnament color="#9A7E45" size={72}/>
+    <small>Сысерть · Урал</small>
+  </div>
+
+  <div style="font-size:0.7rem;letter-spacing:0.1em;text-align:right">
+    © {new Date().getFullYear()} ЭРГК Смирновъ<br/>
+    <span style="opacity:0.4">Все права защищены</span>
+  </div>
+</footer>
